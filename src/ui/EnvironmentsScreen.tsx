@@ -103,7 +103,7 @@ export default function EnvironmentsScreen() {
                             filteredEnvironments.map((environment) => (
                                 <div
                                     key={environment.id}
-                                    className="flex items-center py-1.5 px-2 border-b border-border cursor-pointer hover:bg-accent transition-colors"
+                                    className="flex items-center py-1.5 px-2 border-b border-border cursor-pointer hover:bg-accent"
                                     onClick={() => {}}
                                 >
                                     <div className={`h-7 w-7 ${environment.iconBg} rounded-md flex items-center justify-center mr-2`}>

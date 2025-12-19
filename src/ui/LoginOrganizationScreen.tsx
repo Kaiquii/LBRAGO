@@ -28,7 +28,7 @@ export default function LoginOrganizationScreen() {
             {userLoginInfo.map((info: LoginInfoResponse) => (
               <div
                 key={info.orgId}
-                className="flex items-center py-2 px-3 cursor-pointer hover:bg-accent transition-colors"
+                className="flex items-center py-2 px-3 cursor-pointer hover:bg-accent"
                 onClick={() => { selectOrganization(info) }}
               >
                 {info.organizationImageUrl ? (

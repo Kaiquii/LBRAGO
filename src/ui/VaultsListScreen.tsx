@@ -58,7 +58,7 @@ export default function VaultsListScreen() {
                         filteredVaults.map((vault: DecryptedVault) => (
                             <div
                                 key={vault.id}
-                                className="flex items-center py-2 px-3 border-b border-border last:border-b-0 cursor-pointer hover:bg-accent transition-colors"
+                                className="flex items-center py-2 px-3 border-b border-border last:border-b-0 cursor-pointer hover:bg-accent"
                                 onClick={() => selectVault(vault)}
                             >
                                 <div className={`h-9 w-9 rounded-md flex items-center justify-center mr-3`}>

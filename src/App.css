@@ -119,6 +119,10 @@
   }
 }
 
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
 
 /* Classe para esconder a scrollbar */
 

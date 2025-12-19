@@ -86,7 +86,7 @@ export function VaultUserListView() {
             <div className="rounded-lg border border-border overflow-hidden">
                 {filteredVaultUsers.length > 0 ? (
                     filteredVaultUsers.map((member: VaultMemberResponse) => (
-                        <div key={member.id} className="flex items-center justify-between py-2.5 px-3 border-b border-border last:border-b-0 hover:bg-muted/50 transition-colors duration-150">
+                        <div key={member.id} className="flex items-center justify-between py-2.5 px-3 border-b border-border last:border-b-0 hover:bg-muted/50">
                             <div className="flex items-center gap-3 flex-1 min-w-0 mr-2">
                                 <Avatar className="h-8 w-8 flex-shrink-0">
                                     <AvatarImage src={undefined} alt={member.username} />

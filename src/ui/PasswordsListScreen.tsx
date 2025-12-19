@@ -226,7 +226,7 @@ export default function PasswordsListScreen() {
                             <div key={password.id} className="relative">
                                 <div
                                     className={cn(
-                                        "flex items-center py-2 px-3 cursor-pointer hover:bg-accent transition-colors",
+                                        "flex items-center py-2 px-3 cursor-pointer hover:bg-accent",
                                         selectedPassword?.id === password.id && !editingPassword && "bg-accent",
                                         editingPassword === password.id && "bg-blue-100 dark:bg-blue-900/30"
                                     )}
@@ -251,7 +251,7 @@ export default function PasswordsListScreen() {
                                         </div>
                                         <Info
                                             className={cn(
-                                                "h-4 w-4 text-muted-foreground transition-colors",
+                                                "h-4 w-4 text-muted-foreground",
                                                 (selectedPassword?.id === password.id || editingPassword === password.id) && "text-foreground"
                                             )}
                                         />
@@ -266,7 +266,7 @@ export default function PasswordsListScreen() {
                                             editingPassword === password.id
                                                 ? "bg-blue-50 dark:bg-blue-900/10"
                                                 : "bg-accent/50 dark:bg-accent/20",
-                                            "animate-in fade-in duration-200"
+                                            "animate-in fade-in"
                                         )}
                                     >
                                         {/* Edit/Save Buttons */}

@@ -21,7 +21,7 @@ export default function VerifyCodeScreen() {
     }
 
     return (
-        <div className="flex flex-col justify-center items-center bg-white dark:bg-zinc-900 transition-colors duration-300">
+        <div className="flex flex-col justify-center items-center bg-white dark:bg-zinc-900">
             <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col justify-center items-center p-4 space-y-4">
                 <div className="flex flex-col items-center space-y-2">
                     <img src="/logo.png" alt="LemBraGO" className="h-12 w-12" />

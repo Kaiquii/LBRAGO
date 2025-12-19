@@ -131,7 +131,7 @@ export default function IconSelectorScreen({ imageUrl, setFile, setImageUrl }: I
                         return (
                           <div
                             key={iconIdentifier}
-                            className={`h-8 w-8 border rounded-md flex items-center justify-center cursor-pointer hover:opacity-80 transition bg-white dark:bg-zinc-900 ${selectedIconUrl === iconUrl && !previewImage ? "ring-2 ring-primary" : ""}`}
+                            className={`h-8 w-8 border rounded-md flex items-center justify-center cursor-pointer hover:opacity-80 bg-white dark:bg-zinc-900 ${selectedIconUrl === iconUrl && !previewImage ? "ring-2 ring-primary" : ""}`}
                             onClick={() => handleIconSelect(iconIdentifier)}
                           >
                             <img src={iconUrl} alt={iconIdentifier} className="h-5 w-5 object-contain" />

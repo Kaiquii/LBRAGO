@@ -19,7 +19,7 @@ export default function LoginEmailScreen() {
   }
 
   return (
-    <div className="flex flex-col min-h-screen justify-center items-center  bg-white dark:bg-zinc-900 transition-colors duration-300">
+    <div className="flex flex-col min-h-screen justify-center items-center  bg-white dark:bg-zinc-900">
       <form onSubmit={handleSubmit} className="w-full max-w-sm flex flex-col justify-center items-center p-6 space-y-4">
         <div className="flex flex-col items-center space-y-2">
           <div className="flex items-center gap-3">
